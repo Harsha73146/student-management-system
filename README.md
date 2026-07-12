@@ -135,8 +135,8 @@ http://localhost/student-management-system
 ```
 
 ## 📸 Screenshots
+![alt text](attendence.png) ![alt text](reports.png) ![alt text](login.png) ![alt text](dashboard.png) ![alt text](student.png) ![alt text](course.png)
 
-![alt text](<Screenshot (145).png>) ![alt text](<Screenshot (144).png>) ![alt text](<Screenshot (143).png>) ![alt text](<Screenshot (142).png>) ![alt text](<Screenshot (141).png>)
 
 ## 🎯 Future Improvements
 
